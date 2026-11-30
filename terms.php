@@ -1,0 +1,8 @@
+<?php
+require_once __DIR__ . '/includes/bootstrap.php';
+$pageTitle = 'Terms and conditions | YourRide'; $pageDescription = 'Terms for submitting a taxi booking enquiry through YourRide.'; $activePage = ''; $canonicalPath = 'terms.php';
+require __DIR__ . '/includes/header.php';
+?>
+<section class="page-hero"><div class="container"><p class="eyebrow">YourRide information</p><h1>Terms and conditions.</h1><p class="hero-copy">These terms describe the enquiry process for the YourRide website.</p></div></section>
+<section class="content"><div class="container prose"><h2>Enquiries and booking confirmation</h2><p>Submitting the website form sends a booking enquiry. It does not reserve a vehicle, confirm a booking, or charge a payment. A trip is confirmed only after YourRide confirms the details directly with you.</p><h2>Availability and quotations</h2><p>Availability, vehicle details, route arrangements, and prices depend on the trip and must be confirmed by YourRide. Information not shown on the website should not be assumed.</p><h2>Information you submit</h2><p>Provide accurate contact and trip information so the team can respond. Do not include payment card information, passwords, or unrelated sensitive information in the additional requirements field.</p><h2>Website information</h2><p>The website provides general service information. Photos illustrate vehicle categories and may not depict the specific vehicle assigned to a trip.</p><h2>Business review</h2><p>The business should review these terms for its actual operating, cancellation, payment, and consumer policies before launch.</p></div></section>
+<?php require __DIR__ . '/includes/footer.php'; ?>

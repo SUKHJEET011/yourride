@@ -1,0 +1,31 @@
+/private/config.local.php
+/private/sessions/*
+!/private/sessions/.gitkeep
+/private/logs/*
+!/private/logs/.gitkeep
+/uploads/*
+!/uploads/.htaccess
+!/uploads/.gitkeep
+
+# Local environment and backup files
+/.env
+/.env.*
+!/.env.example
+*.log
+*.tmp
+*.bak
+*.dump
+*.sql
+!/migrations/*.sql
+*.sql.gz
+*.sqlite
+*.sqlite3
+/.backup/
+**/.backup/
+/backups/
+
+# Local editor and OS metadata
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
